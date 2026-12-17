@@ -1,0 +1,690 @@
+/* ==========================================
+   DEWISH — PLAYFUL BEAUTY DIRECTORY
+========================================== */
+
+.brands-page {
+    background: #fffaf6;
+    color: #49383a;
+    overflow: hidden;
+    padding-bottom: 75px;
+}
+
+/* HERO */
+
+.brands-hero {
+    position: relative;
+    min-height: 465px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 65px 25px;
+    overflow: hidden;
+    background: #f7e8e7;
+    text-align: center;
+}
+
+.brands-hero::before {
+    content: "";
+    position: absolute;
+    width: 440px;
+    height: 440px;
+    left: -180px;
+    top: -200px;
+    border: 1px solid rgba(177, 123, 128, 0.2);
+    border-radius: 50%;
+}
+
+.brands-hero::after {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    right: -130px;
+    bottom: -200px;
+    border: 1px solid rgba(177, 123, 128, 0.2);
+    border-radius: 50%;
+}
+
+.brands-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.brands-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+    color: #a96f76;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2.8px;
+}
+
+.brands-eyebrow span {
+    font-size: 13px;
+}
+
+.brands-hero h1 {
+    margin: 0;
+    color: #503d40;
+    font-family: Georgia, serif;
+    font-size: clamp(43px, 6vw, 70px);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -2px;
+}
+
+.brands-hero h1 span {
+    color: #b4777e;
+    font-style: italic;
+}
+
+.brands-hero-content p {
+    margin: 21px 0 27px;
+    color: #92777a;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.brands-explore-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 23px;
+    border: 1px solid #b77d83;
+    border-radius: 30px;
+    background: #b77d83;
+    color: white;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    transition: 0.25s ease;
+}
+
+.brands-explore-btn:hover {
+    transform: translateY(-3px);
+    background: #a66e75;
+    border-color: #a66e75;
+    color: white;
+}
+
+.brands-explore-btn span {
+    font-size: 15px;
+}
+
+.brands-hero-decoration {
+    position: absolute;
+    color: #c28b90;
+    pointer-events: none;
+}
+
+.brands-deco-one {
+    top: 65px;
+    left: 15%;
+    font-size: 55px;
+    transform: rotate(-18deg);
+}
+
+.brands-deco-two {
+    right: 16%;
+    top: 75px;
+    font-size: 37px;
+    color: #d0a08e;
+}
+
+.brands-deco-three {
+    bottom: 60px;
+    left: 20%;
+    font-size: 46px;
+    transform: rotate(-15deg);
+}
+
+.brands-deco-four {
+    right: 22%;
+    bottom: 65px;
+    font-size: 44px;
+}
+
+.brands-hero-sticker {
+    position: absolute;
+    z-index: 3;
+    top: 55px;
+    right: 11%;
+    width: 85px;
+    height: 85px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    border-radius: 50%;
+    background: #e9b8a9;
+    color: #754e4e;
+    transform: rotate(12deg);
+    box-shadow: 0 5px 15px rgba(120, 75, 70, 0.08);
+}
+
+.brands-hero-sticker span {
+    font-size: 7px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.brands-hero-sticker strong {
+    font-size: 21px;
+}
+
+/* CATALOG */
+
+.brands-catalog {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 75px 30px 30px;
+}
+
+.brands-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.brands-section-label {
+    display: block;
+    margin-bottom: 10px;
+    color: #b17b80;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.brands-heading h2 {
+    margin: 0;
+    color: #49383a;
+    font-family: Georgia, serif;
+    font-size: 37px;
+    font-weight: 400;
+}
+
+.brands-heading h2 em {
+    color: #b4777e;
+    font-weight: 400;
+}
+
+.brands-heading p {
+    margin: 10px 0 0;
+    color: #a18b8b;
+    font-size: 12px;
+}
+
+.brands-heading-decoration {
+    display: flex;
+    width: 65px;
+    height: 65px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e8c9c5;
+    border-radius: 50%;
+    color: #bd8588;
+    font-size: 35px;
+    transform: rotate(-12deg);
+}
+
+/* TOOLBAR */
+
+.brands-toolbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.brands-search {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    width: 330px;
+    height: 46px;
+    padding: 0 17px;
+    border: 1px solid #ead9d5;
+    border-radius: 30px;
+    background: white;
+    color: #b17b80;
+    transition: 0.25s ease;
+}
+
+.brands-search:focus-within {
+    border-color: #bd8588;
+    box-shadow: 0 4px 16px rgba(126, 82, 87, 0.08);
+}
+
+.brands-search i {
+    font-size: 12px;
+}
+
+.brands-search input {
+    width: 100%;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #49383a;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.brands-search input::placeholder {
+    color: #b9a5a4;
+}
+
+.brands-filters {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.brand-filter {
+    height: 46px;
+    padding: 0 18px;
+    border: 1px solid #ead9d5;
+    border-radius: 30px;
+    background: #fff;
+    color: #927b7c;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.25s ease;
+}
+
+.brand-filter:hover {
+    border-color: #bd8588;
+    color: #a66e75;
+}
+
+.brand-filter.active {
+    border-color: #b77d83;
+    background: #b77d83;
+    color: white;
+}
+
+/* DIRECTORY META */
+
+.brands-directory-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 17px;
+    color: #b08a88;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* STORE CARDS */
+
+.brands-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 19px;
+}
+
+.brand-card {
+    position: relative;
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    align-items: center;
+    padding: 19px 18px 17px;
+    border: 1px solid #f0e3df;
+    border-radius: 19px 19px 19px 5px;
+    background: #fff;
+    color: inherit;
+    text-align: center;
+    text-decoration: none;
+    overflow: hidden;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.brand-card:nth-child(4n + 2) {
+    background: #fff5f1;
+    border-radius: 5px 19px 19px 19px;
+}
+
+.brand-card:nth-child(4n + 3) {
+    background: #fff9ee;
+}
+
+.brand-card:nth-child(4n) {
+    background: #fdf2f2;
+    border-radius: 19px 5px 19px 19px;
+}
+
+.brand-card:hover {
+    transform: translateY(-6px) rotate(-0.5deg);
+    border-color: #dcb8b5;
+    box-shadow: 0 13px 28px rgba(110, 71, 73, 0.09);
+}
+
+.brand-card-top {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.brand-card-number {
+    color: #b8a09d;
+    font-family: Georgia, serif;
+    font-size: 10px;
+    font-style: italic;
+}
+
+.brand-card-heart {
+    color: #c38a8d;
+    font-size: 21px;
+    transition: transform 0.25s ease;
+}
+
+.brand-card:hover .brand-card-heart {
+    transform: scale(1.2) rotate(12deg);
+}
+
+.brand-profile-image {
+    position: relative;
+    width: 112px;
+    height: 112px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 17px;
+    overflow: hidden;
+    border: 4px solid #fff;
+    border-radius: 50%;
+    background: #f6e5e2;
+    box-shadow: 0 3px 12px rgba(115, 76, 76, 0.08);
+}
+
+.brand-profile-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.brand-card:hover .brand-profile-image img {
+    transform: scale(1.08);
+}
+
+.brand-logo-placeholder {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    background: #f2dedb;
+    color: #a8757a;
+    font-family: Georgia, serif;
+    font-size: 42px;
+}
+
+.brand-card-info {
+    width: 100%;
+    min-height: 61px;
+}
+
+.brand-card-info h3 {
+    margin: 0 0 10px;
+    overflow-wrap: anywhere;
+    color: #49383a;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: 400;
+}
+
+.brand-store-type {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 30px;
+    background: #f6e7e5;
+    color: #aa7378;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.brand-store-type.reseller {
+    background: #f7eddf;
+    color: #a58965;
+}
+
+.brand-card-bottom {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 17px;
+    padding-top: 13px;
+    border-top: 1px dashed #eadbd7;
+    color: #a98785;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.brand-card-bottom span:last-child {
+    color: #b4777e;
+    font-size: 16px;
+    transition: transform 0.25s ease;
+}
+
+.brand-card:hover .brand-card-bottom span:last-child {
+    transform: translateX(4px);
+}
+
+/* EMPTY STATE */
+
+.brands-empty {
+    grid-column: 1 / -1;
+    padding: 70px 20px;
+    color: #a58d8f;
+    text-align: center;
+}
+
+.brands-empty > span {
+    display: block;
+    margin-bottom: 12px;
+    color: #c28b90;
+    font-size: 38px;
+}
+
+.brands-empty h3 {
+    margin: 0 0 9px;
+    color: #594447;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.brands-empty p {
+    margin: 0;
+    font-size: 12px;
+}
+
+/* BOTTOM BANNER */
+
+.brands-bottom-banner {
+    position: relative;
+    display: flex;
+    max-width: 1180px;
+    min-height: 155px;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 65px auto 0;
+    padding: 30px;
+    border-radius: 22px;
+    background: #f5e7e4;
+    text-align: center;
+    overflow: hidden;
+}
+
+.brands-bottom-banner > div > span {
+    color: #ae777d;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.brands-bottom-banner h2 {
+    margin: 10px 0 0;
+    color: #503d40;
+    font-family: Georgia, serif;
+    font-size: 31px;
+    font-weight: 400;
+}
+
+.brands-bottom-banner h2 em {
+    color: #b4777e;
+}
+
+.brands-bottom-flower,
+.brands-bottom-heart {
+    color: #c28b90;
+    font-size: 49px;
+}
+
+.brands-bottom-flower {
+    transform: rotate(-15deg);
+}
+
+.brands-bottom-heart {
+    transform: rotate(12deg);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .brands-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .brands-hero-sticker {
+        right: 6%;
+    }
+}
+
+@media (max-width: 760px) {
+    .brands-hero {
+        min-height: 420px;
+    }
+
+    .brands-hero-sticker {
+        top: 25px;
+        right: 5%;
+        width: 65px;
+        height: 65px;
+    }
+
+    .brands-hero-sticker span {
+        font-size: 6px;
+    }
+
+    .brands-deco-one {
+        left: 5%;
+    }
+
+    .brands-deco-two {
+        right: 5%;
+    }
+
+    .brands-catalog {
+        padding: 55px 20px 20px;
+    }
+
+    .brands-heading h2 {
+        font-size: 30px;
+    }
+
+    .brands-toolbar {
+        flex-wrap: wrap;
+    }
+
+    .brands-search {
+        width: 100%;
+    }
+
+    .brands-filters {
+        width: 100%;
+    }
+
+    .brand-filter {
+        flex: 1;
+        padding: 0 8px;
+        font-size: 10px;
+    }
+
+    .brands-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+    }
+
+    .brands-bottom-banner {
+        margin: 45px 15px 0;
+        gap: 12px;
+    }
+
+    .brands-bottom-banner h2 {
+        font-size: 24px;
+    }
+
+    .brands-bottom-flower,
+    .brands-bottom-heart {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 420px) {
+    .brands-hero h1 {
+        font-size: 43px;
+    }
+
+    .brands-hero-content p {
+        font-size: 11px;
+    }
+
+    .brands-catalog {
+        padding-right: 14px;
+        padding-left: 14px;
+    }
+
+    .brands-heading-decoration {
+        width: 45px;
+        height: 45px;
+        font-size: 25px;
+    }
+
+    .brand-card {
+        padding: 14px 11px;
+    }
+
+    .brand-profile-image {
+        width: 88px;
+        height: 88px;
+    }
+
+    .brand-card-info h3 {
+        font-size: 16px;
+    }
+
+    .brands-directory-meta {
+        font-size: 8px;
+    }
+}

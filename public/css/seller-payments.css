@@ -1,0 +1,769 @@
+/* =========================================================
+   DEWISH — SELLER PAYMENT METHODS
+   Soft feminine editorial • Dusty rose • Warm ivory
+   Scoped: Payment Methods content only
+   ========================================================= */
+
+.seller-dashboard .payment-page {
+    --pm-rose: #ad777e;
+    --pm-rose-dark: #784b55;
+    --pm-rose-soft: #f7e9e9;
+    --pm-ivory: #fffaf7;
+    --pm-white: #fffefd;
+    --pm-text: #57464b;
+    --pm-muted: #a18b90;
+    --pm-border: #efdfdf;
+
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 42px 44px 75px;
+    color: var(--pm-text);
+    font-family: "Inter", sans-serif;
+    box-sizing: border-box;
+}
+
+.seller-dashboard .payment-page *,
+.seller-dashboard .payment-page *::before,
+.seller-dashboard .payment-page *::after,
+.seller-dashboard .payment-modal *,
+.seller-dashboard .payment-modal *::before,
+.seller-dashboard .payment-modal *::after {
+    box-sizing: border-box;
+}
+
+/* HEADING */
+
+.seller-dashboard .payment-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 25px;
+    margin-bottom: 32px;
+}
+
+.seller-dashboard .payment-eyebrow {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: var(--pm-rose);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    text-transform: uppercase;
+}
+
+.seller-dashboard .payment-heading h1 {
+    margin: 0;
+    color: #654750;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(32px, 3.4vw, 44px);
+    font-weight: 400;
+    letter-spacing: -1.2px;
+    line-height: 1.2;
+}
+
+.seller-dashboard .payment-heading p {
+    margin: 11px 0 0;
+    color: var(--pm-muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* BUTTONS */
+
+.seller-dashboard .payment-add-btn,
+.seller-dashboard .payment-empty button,
+.seller-dashboard .payment-save-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 45px;
+    padding: 12px 21px;
+    color: #fff;
+    background: linear-gradient(115deg, #b17b83, #93616b);
+    border: 1px solid transparent;
+    border-radius: 5px 16px 5px 16px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    transition: 0.22s ease;
+}
+
+.seller-dashboard .payment-add-btn:hover,
+.seller-dashboard .payment-empty button:hover,
+.seller-dashboard .payment-save-btn:hover {
+    background: linear-gradient(115deg, #98636d, #784b55);
+    box-shadow: 0 7px 18px rgba(120, 75, 85, 0.16);
+    transform: translateY(-2px);
+}
+
+/* ALERTS */
+
+.seller-dashboard .payment-alert {
+    margin-bottom: 20px;
+    padding: 15px 19px;
+    border: 1px solid var(--pm-border);
+    border-radius: 5px 16px 5px 16px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.seller-dashboard .payment-alert ul {
+    margin: 7px 0 0;
+    padding-left: 20px;
+}
+
+.seller-dashboard .payment-alert.success {
+    color: #58765f;
+    background: #f1f7f0;
+    border-color: #dcebdc;
+}
+
+.seller-dashboard .payment-alert.error {
+    color: #a65360;
+    background: #fff1f2;
+    border-color: #f0d8da;
+}
+
+/* INFORMATION BANNER */
+
+.seller-dashboard .payment-info {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    overflow: hidden;
+    margin-bottom: 38px;
+    padding: 25px 29px;
+    background: linear-gradient(115deg, #fffaf7, #f8eaea);
+    border: 1px solid #efdddd;
+    border-radius: 5px 23px 5px 23px;
+}
+
+.seller-dashboard .payment-info::after {
+    content: "♡";
+    position: absolute;
+    right: 24px;
+    bottom: -31px;
+    color: rgba(169, 110, 120, 0.1);
+    font-family: Georgia, serif;
+    font-size: 105px;
+    pointer-events: none;
+}
+
+.seller-dashboard .payment-info-icon {
+    display: flex;
+    flex: 0 0 49px;
+    align-items: center;
+    justify-content: center;
+    width: 49px;
+    height: 49px;
+    color: var(--pm-rose);
+    background: #f5e3e4;
+    border-radius: 50%;
+    font-family: Georgia, serif;
+    font-size: 26px;
+}
+
+.seller-dashboard .payment-info h3 {
+    margin: 0 0 7px;
+    color: #76535c;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.seller-dashboard .payment-info p {
+    max-width: 680px;
+    margin: 0;
+    color: #967f84;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* SECTION HEADING */
+
+.seller-dashboard .payment-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 19px;
+    padding-bottom: 17px;
+    border-bottom: 1px solid var(--pm-border);
+}
+
+.seller-dashboard .payment-section-heading h2 {
+    margin: 0;
+    color: #684b54;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.seller-dashboard .payment-section-heading p {
+    margin: 7px 0 0;
+    color: var(--pm-muted);
+    font-size: 11px;
+}
+
+/* PAYMENT GRID */
+
+.seller-dashboard .payment-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* PAYMENT CARD */
+
+.seller-dashboard .payment-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 25px;
+    background: var(--pm-white);
+    border: 1px solid var(--pm-border);
+    border-radius: 5px 22px 5px 22px;
+    box-shadow: 0 6px 22px rgba(115, 72, 79, 0.045);
+    transition: 0.25s ease;
+}
+
+.seller-dashboard .payment-card:hover {
+    transform: translateY(-3px);
+    border-color: #dfc1c5;
+    box-shadow: 0 12px 28px rgba(115, 72, 79, 0.09);
+}
+
+.seller-dashboard .payment-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 23px;
+}
+
+.seller-dashboard .payment-method-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 49px;
+    height: 49px;
+    color: var(--pm-rose);
+    background: #f8eaea;
+    border: 1px solid #f0dddd;
+    border-radius: 15px 5px 15px 5px;
+    font-family: Georgia, serif;
+    font-size: 25px;
+}
+
+.seller-dashboard .payment-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 28px;
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+.seller-dashboard .payment-status.active {
+    color: #60816a;
+    background: #eff7f0;
+    border: 1px solid #dcebdd;
+}
+
+.seller-dashboard .payment-status.inactive {
+    color: #a16d42;
+    background: #fff5e9;
+    border: 1px solid #f0dfc9;
+}
+
+.seller-dashboard .payment-card-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.seller-dashboard .payment-type {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--pm-rose);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.seller-dashboard .payment-card-content h3 {
+    margin: 0;
+    color: #654750;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 23px;
+    font-weight: 400;
+    overflow-wrap: anywhere;
+}
+
+.seller-dashboard .payment-account-name {
+    margin: 15px 0 7px;
+    color: #9a8589;
+    font-size: 11px;
+}
+
+.seller-dashboard .payment-account-number {
+    color: #684b54;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    overflow-wrap: anywhere;
+}
+
+.seller-dashboard .payment-provider {
+    margin: 10px 0 0;
+    color: var(--pm-muted);
+    font-size: 11px;
+}
+
+.seller-dashboard .payment-qr-preview {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 190px;
+    margin-top: 18px;
+    padding: 15px;
+    background: #fffaf8;
+    border: 1px solid #f0e1df;
+    border-radius: 5px 16px 5px 16px;
+}
+
+.seller-dashboard .payment-qr-preview img {
+    display: block;
+    width: 100%;
+    max-width: 175px;
+    max-height: 175px;
+    object-fit: contain;
+}
+
+/* CARD ACTIONS */
+
+.seller-dashboard .payment-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 25px;
+    padding-top: 18px;
+    border-top: 1px solid #f1e7e6;
+}
+
+.seller-dashboard .payment-card-actions form {
+    display: flex;
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.seller-dashboard .payment-card-actions button {
+    display: inline-flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    min-height: 37px;
+    padding: 9px 13px;
+    border: 1px solid transparent;
+    border-radius: 5px 12px 5px 12px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.seller-dashboard .payment-edit-btn {
+    color: #94616b;
+    background: #f9eeee;
+    border-color: #efdcdc !important;
+}
+
+.seller-dashboard .payment-edit-btn:hover {
+    background: #f2dfe1;
+}
+
+.seller-dashboard .payment-toggle-btn {
+    color: #647c68;
+    background: #f0f6ef;
+    border-color: #dfebdd !important;
+}
+
+.seller-dashboard .payment-toggle-btn:hover {
+    background: #e3efe2;
+}
+
+.seller-dashboard .payment-delete-btn {
+    color: #a65360;
+    background: #fff1f2;
+    border-color: #f0d8da !important;
+}
+
+.seller-dashboard .payment-delete-btn:hover {
+    color: white;
+    background: #a85f6b;
+}
+
+/* EMPTY STATE */
+
+.seller-dashboard .payment-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 320px;
+    padding: 45px 25px;
+    background: linear-gradient(145deg, #fffefd, #fff7f5);
+    border: 1px dashed #e8cfd1;
+    border-radius: 5px 24px 5px 24px;
+    text-align: center;
+}
+
+.seller-dashboard .payment-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 66px;
+    height: 66px;
+    margin-bottom: 20px;
+    color: var(--pm-rose);
+    background: #f8e9e9;
+    border-radius: 50%;
+    font-family: Georgia, serif;
+    font-size: 32px;
+}
+
+.seller-dashboard .payment-empty h3 {
+    margin: 0;
+    color: #76535c;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 26px;
+    font-weight: 400;
+}
+
+.seller-dashboard .payment-empty p {
+    max-width: 370px;
+    margin: 11px 0 22px;
+    color: var(--pm-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* =========================================================
+   PAYMENT MODAL
+   Modal is outside .payment-page, so scoped separately.
+   ========================================================= */
+
+.seller-dashboard .payment-modal {
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 22px;
+}
+
+.seller-dashboard .payment-modal.show {
+    display: flex;
+}
+
+.seller-dashboard .payment-modal-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(55, 37, 42, 0.48);
+    backdrop-filter: blur(5px);
+}
+
+.seller-dashboard .payment-modal-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 570px;
+    max-height: calc(100vh - 44px);
+    overflow-y: auto;
+    padding: 30px;
+    background: #fffdfb;
+    border: 1px solid #efdddd;
+    border-radius: 7px 25px 7px 25px;
+    box-shadow: 0 22px 65px rgba(64, 40, 46, 0.2);
+    animation: paymentModalIn 0.22s ease;
+}
+
+@keyframes paymentModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.985);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.seller-dashboard .payment-modal-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--pm-border);
+}
+
+.seller-dashboard .payment-modal-heading h2 {
+    margin: 0;
+    color: #654750;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 29px;
+    font-weight: 400;
+}
+
+.seller-dashboard .payment-modal-heading p {
+    margin: 8px 0 0;
+    color: var(--pm-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.seller-dashboard .payment-modal-heading > button {
+    display: flex;
+    flex: 0 0 34px;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    color: #956a72;
+    background: #f9eeee;
+    border: 1px solid #efdcdc;
+    border-radius: 50%;
+    font-size: 23px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.seller-dashboard .payment-modal-heading > button:hover {
+    color: white;
+    background: #98636d;
+}
+
+.seller-dashboard .payment-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 19px;
+}
+
+.seller-dashboard .payment-form-group label {
+    color: #76535c;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.seller-dashboard .payment-form-group label span {
+    color: #ad999d;
+    font-weight: 400;
+}
+
+.seller-dashboard .payment-form-group input,
+.seller-dashboard .payment-form-group select {
+    display: block;
+    width: 100%;
+    min-height: 45px;
+    padding: 11px 13px;
+    color: #624b51;
+    background: #fffefd;
+    border: 1px solid #ead8d9;
+    border-radius: 5px 13px 5px 13px;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.seller-dashboard .payment-form-group input::placeholder {
+    color: #b7a4a7;
+}
+
+.seller-dashboard .payment-form-group input:focus,
+.seller-dashboard .payment-form-group select:focus {
+    border-color: var(--pm-rose);
+    box-shadow: 0 0 0 3px rgba(169, 110, 120, 0.09);
+}
+
+.seller-dashboard .payment-form-group input[type="file"] {
+    padding: 9px;
+    background: #fff9f7;
+}
+
+.seller-dashboard .payment-form-group small {
+    color: var(--pm-muted);
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.seller-dashboard .payment-qr-upload-preview {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    padding: 15px;
+    background: #fff9f7;
+    border: 1px solid var(--pm-border);
+    border-radius: 5px 15px 5px 15px;
+}
+
+.seller-dashboard .payment-qr-upload-preview img {
+    display: block;
+    max-width: 190px;
+    max-height: 190px;
+    object-fit: contain;
+}
+
+.seller-dashboard .payment-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 27px;
+    padding-top: 20px;
+    border-top: 1px solid var(--pm-border);
+}
+
+.seller-dashboard .payment-cancel-btn {
+    min-height: 43px;
+    padding: 11px 19px;
+    color: #936873;
+    background: #fff;
+    border: 1px solid #e8d4d6;
+    border-radius: 5px 14px 5px 14px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.seller-dashboard .payment-cancel-btn:hover {
+    background: #f9eeee;
+}
+
+.seller-dashboard .payment-save-btn {
+    min-height: 43px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .seller-dashboard .payment-page {
+        padding: 35px 27px 60px;
+    }
+
+    .seller-dashboard .payment-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .seller-dashboard .payment-page {
+        padding: 27px 17px 45px;
+    }
+
+    .seller-dashboard .payment-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .seller-dashboard .payment-heading h1 {
+        font-size: 34px;
+    }
+
+    .seller-dashboard .payment-add-btn {
+        width: 100%;
+    }
+
+    .seller-dashboard .payment-info {
+        align-items: flex-start;
+        gap: 13px;
+        padding: 20px 17px;
+    }
+
+    .seller-dashboard .payment-info-icon {
+        flex-basis: 40px;
+        width: 40px;
+        height: 40px;
+        font-size: 22px;
+    }
+
+    .seller-dashboard .payment-info h3 {
+        font-size: 18px;
+    }
+
+    .seller-dashboard .payment-section-heading h2 {
+        font-size: 22px;
+    }
+
+    .seller-dashboard .payment-card {
+        padding: 21px 18px;
+    }
+
+    .seller-dashboard .payment-card-actions {
+        gap: 8px;
+    }
+
+    .seller-dashboard .payment-card-actions button {
+        padding: 9px 10px;
+        font-size: 10px;
+    }
+
+    .seller-dashboard .payment-modal-content {
+        padding: 23px 18px;
+    }
+
+    .seller-dashboard .payment-modal-heading h2 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 380px) {
+    .seller-dashboard .payment-card-actions {
+        flex-direction: column;
+    }
+
+    .seller-dashboard .payment-card-actions form,
+    .seller-dashboard .payment-card-actions > button {
+        width: 100%;
+    }
+
+    .seller-dashboard .payment-modal-actions {
+        flex-direction: column-reverse;
+    }
+
+    .seller-dashboard .payment-modal-actions button {
+        width: 100%;
+    }
+}
+
+.account-payment-qr {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 16px;
+}
+
+.account-payment-qr img {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+}

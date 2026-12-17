@@ -1,0 +1,359 @@
+.seller-profile-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 55px 35px 90px;
+    color: #49383d;
+}
+
+.seller-profile-heading {
+    margin-bottom: 30px;
+}
+
+.seller-back-link {
+    display: inline-block;
+    margin-bottom: 32px;
+    color: #98737e;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.seller-back-link:hover {
+    color: #754b59;
+}
+
+.seller-eyebrow {
+    display: block;
+    color: #b17d8d;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 10px;
+}
+
+.seller-profile-heading h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 500;
+    margin: 0 0 10px;
+    color: #513b43;
+}
+
+.seller-profile-heading p {
+    color: #98868b;
+    font-size: 13px;
+    margin: 0;
+}
+
+.seller-profile-card {
+    background: #fffdfc;
+    border: 1px solid #eee3e3;
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: 0 12px 35px rgba(91, 57, 69, 0.045);
+}
+
+.seller-avatar-section {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.seller-avatar-preview {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 50%;
+    background: #f3e5e8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.seller-avatar-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.seller-avatar-placeholder {
+    color: #956d7b;
+    font-family: "Playfair Display", serif;
+    font-size: 38px;
+}
+
+.seller-avatar-info h3 {
+    font-size: 15px;
+    color: #513b43;
+    margin: 0 0 7px;
+}
+
+.seller-avatar-info p {
+    color: #98868b;
+    font-size: 12px;
+    margin: 0 0 12px;
+}
+
+.seller-upload-button {
+    display: inline-block;
+    background: #f4e8eb;
+    color: #875b6a;
+    border-radius: 30px;
+    padding: 9px 17px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.seller-upload-button:hover {
+    background: #ead6dc;
+}
+
+.seller-avatar-info small {
+    display: block;
+    color: #aa9a9e;
+    font-size: 10px;
+    margin-top: 9px;
+}
+
+.seller-profile-divider {
+    height: 1px;
+    background: #f0e7e7;
+    margin: 32px 0;
+}
+
+.seller-profile-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 22px;
+}
+
+.seller-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.seller-field label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #715760;
+}
+
+.seller-field input {
+    width: 100%;
+    min-height: 46px;
+    padding: 0 14px;
+    border: 1px solid #eadfe1;
+    border-radius: 9px;
+    background: #fff;
+    color: #513b43;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    transition:
+        border-color 0.2s,
+        box-shadow 0.2s;
+}
+
+.seller-field input:focus {
+    border-color: #bd8b9b;
+    box-shadow: 0 0 0 3px rgba(189, 139, 155, 0.12);
+}
+
+.seller-field input::placeholder {
+    color: #b8aaad;
+}
+
+.seller-field-error {
+    color: #bd5263;
+    font-size: 11px;
+}
+
+.seller-profile-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #f0e7e7;
+}
+
+.seller-cancel-button,
+.seller-save-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 43px;
+    padding: 0 21px;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.seller-cancel-button {
+    color: #927b82;
+    background: #f7f1f2;
+}
+
+.seller-save-button {
+    border: none;
+    background: #895e6c;
+    color: #fff;
+}
+
+.seller-save-button:hover {
+    background: #704754;
+    transform: translateY(-1px);
+}
+
+.seller-profile-success {
+    background: #edf5ed;
+    color: #557653;
+    border-radius: 9px;
+    padding: 13px 17px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.seller-profile-errors {
+    background: #fff0f0;
+    color: #a54e5a;
+    border-radius: 9px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
+.seller-profile-errors ul {
+    margin: 8px 0 0;
+    padding-left: 18px;
+}
+
+@media (max-width: 650px) {
+    .seller-profile-page {
+        padding: 35px 17px 60px;
+    }
+
+    .seller-profile-card {
+        padding: 23px 18px;
+    }
+
+    .seller-profile-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .seller-avatar-section {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .seller-avatar-preview {
+        width: 75px;
+        height: 75px;
+    }
+
+    .seller-profile-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .seller-cancel-button,
+    .seller-save-button {
+        width: 100%;
+    }
+}
+
+
+.seller-banner-section {
+    margin-bottom: 5px;
+}
+
+.seller-banner-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 17px;
+}
+
+.seller-banner-heading h3 {
+    font-size: 15px;
+    color: #513b43;
+    margin: 0 0 7px;
+}
+
+.seller-banner-heading p {
+    color: #98868b;
+    font-size: 12px;
+    margin: 0;
+}
+
+.seller-banner-badge {
+    background: #f4e8eb;
+    color: #875b6a;
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.seller-banner-preview {
+    width: 100%;
+    aspect-ratio: 16 / 6;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #f3e5e8;
+    margin-bottom: 15px;
+}
+
+.seller-banner-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.seller-banner-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #875b6a;
+    background: linear-gradient(120deg, #f4e8eb, #ead6dc);
+}
+
+.seller-banner-placeholder span {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(16px, 3vw, 27px);
+}
+
+.seller-banner-placeholder small,
+.seller-banner-note {
+    color: #98868b;
+    font-size: 11px;
+}
+
+.seller-banner-note {
+    display: block;
+    margin-top: 10px;
+}
+
+@media (max-width: 650px) {
+    .seller-banner-preview {
+        aspect-ratio: 16 / 9;
+    }
+
+    .seller-banner-heading {
+        align-items: flex-start;
+    }
+}

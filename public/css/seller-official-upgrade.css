@@ -1,0 +1,327 @@
+.official-upgrade-page {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 42px 28px 70px;
+    color: #493b3d;
+}
+
+.official-upgrade-heading {
+    margin-bottom: 30px;
+}
+
+.official-upgrade-back {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: #91636e;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.official-upgrade-back:hover {
+    color: #633e49;
+}
+
+.official-upgrade-eyebrow {
+    display: block;
+    color: #b17b87;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.official-upgrade-heading h1 {
+    margin: 0 0 12px;
+    color: #553c43;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(30px, 5vw, 43px);
+    font-weight: 500;
+}
+
+.official-upgrade-heading > p {
+    max-width: 650px;
+    margin: 0;
+    color: #8b777b;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.upgrade-store-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 24px 26px;
+    margin-bottom: 24px;
+    background: #fbf4f3;
+    border: 1px solid #f0e1df;
+    border-radius: 14px;
+}
+
+.upgrade-store-info > div > span {
+    color: #ad7d85;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.upgrade-store-info h2 {
+    margin: 8px 0 5px;
+    color: #553c43;
+    font-size: 20px;
+}
+
+.upgrade-store-info p {
+    margin: 0;
+    color: #907e81;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.upgrade-current-badge {
+    flex-shrink: 0;
+    padding: 7px 13px;
+    color: #8c6570;
+    background: #f1e4e4;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.upgrade-alert,
+.upgrade-status {
+    padding: 16px 19px;
+    margin-bottom: 22px;
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.upgrade-alert ul {
+    margin: 8px 0 0;
+    padding-left: 20px;
+}
+
+.upgrade-alert-success {
+    color: #426b54;
+    background: #edf6ef;
+}
+
+.upgrade-alert-error,
+.upgrade-status-rejected {
+    color: #914e55;
+    background: #fbefef;
+}
+
+.upgrade-alert-info {
+    color: #756044;
+    background: #f8f2e8;
+}
+
+.upgrade-status-pending {
+    color: #856a3e;
+    background: #faf5e9;
+}
+
+.upgrade-status strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.upgrade-status p {
+    margin: 0 0 5px;
+}
+
+.official-upgrade-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.upgrade-form-section {
+    padding: 28px;
+    background: #fff;
+    border: 1px solid #eee4e3;
+    border-radius: 14px;
+}
+
+.upgrade-section-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 27px;
+}
+
+.upgrade-section-heading > span {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    color: #986a76;
+    background: #f8eded;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.upgrade-section-heading h2 {
+    margin: 0 0 6px;
+    color: #583f46;
+    font-size: 18px;
+}
+
+.upgrade-section-heading p {
+    margin: 0;
+    color: #9a878a;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.upgrade-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 20px;
+}
+
+.upgrade-field:last-child {
+    margin-bottom: 0;
+}
+
+.upgrade-field label,
+.upgrade-document-field label {
+    color: #614b50;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.upgrade-field input,
+.upgrade-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    color: #554348;
+    background: #fffdfd;
+    border: 1px solid #eadcdd;
+    border-radius: 9px;
+    outline: none;
+    font: inherit;
+    font-size: 13px;
+    transition:
+        border-color 0.2s,
+        box-shadow 0.2s;
+}
+
+.upgrade-field input:focus,
+.upgrade-field textarea:focus {
+    border-color: #c18d99;
+    box-shadow: 0 0 0 3px rgba(193, 141, 153, 0.12);
+}
+
+.upgrade-field textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.upgrade-field-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.upgrade-document-field {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px 0;
+    border-top: 1px solid #f1e9e8;
+}
+
+.upgrade-document-field:first-of-type {
+    border-top: 0;
+}
+
+.upgrade-document-field > div {
+    min-width: 0;
+}
+
+.upgrade-document-field p {
+    margin: 6px 0;
+    color: #978589;
+    font-size: 12px;
+}
+
+.upgrade-document-field small {
+    display: block;
+    color: #a47753;
+    font-size: 11px;
+}
+
+.upgrade-document-field input {
+    max-width: 260px;
+    color: #78666a;
+    font-size: 11px;
+}
+
+.upgrade-form-footer {
+    padding: 10px 2px;
+}
+
+.upgrade-form-footer p {
+    margin: 0 0 18px;
+    color: #96868a;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.upgrade-form-footer button {
+    width: 100%;
+    padding: 15px 22px;
+    color: #fff;
+    background: #855967;
+    border: 0;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition:
+        background 0.2s,
+        transform 0.2s;
+}
+
+.upgrade-form-footer button:hover {
+    background: #694451;
+    transform: translateY(-1px);
+}
+
+@media (max-width: 650px) {
+    .official-upgrade-page {
+        padding: 28px 17px 50px;
+    }
+
+    .upgrade-form-section {
+        padding: 21px 17px;
+    }
+
+    .upgrade-field-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .upgrade-document-field {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .upgrade-document-field input {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .upgrade-store-info {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

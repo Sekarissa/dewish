@@ -1,0 +1,52 @@
+.detail-store-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.detail-store-actions a {
+    color: #6f263d;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.detail-store-actions .chat-seller-link,
+.store-chat-btn {
+    display: inline-block;
+    padding: 9px 15px;
+    border: 1px solid #6f263d;
+    background: #6f263d;
+    color: #fff;
+    text-decoration: none;
+    font-size: 11px;
+    text-align: center;
+    transition: 0.2s ease;
+}
+
+.detail-store-actions .chat-seller-link:hover,
+.store-chat-btn:hover {
+    background: #4b182b;
+}
+
+.store-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+@media (max-width: 600px) {
+    .detail-store {
+        flex-wrap: wrap;
+    }
+
+    .detail-store-actions {
+        width: 100%;
+        flex-direction: row;
+        justify-content: flex-end;
+    }
+
+    .store-header-actions {
+        flex-wrap: wrap;
+    }
+}
